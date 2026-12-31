@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Monitor business performance, manage projects and team workflows, and turn operational data into actionable insights with an all-in-one dashboard for growing teams.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
